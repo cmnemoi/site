@@ -1,4 +1,4 @@
-FROM docker.io/library/node:24-alpine AS build
+FROM docker.io/library/node:26-alpine AS build
 WORKDIR /site
 COPY package.json package-lock.json ./
 RUN npm ci
@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 # Le maître nginx tourne lui aussi sans privilèges, d'où le port 8080.
-FROM docker.io/nginxinc/nginx-unprivileged:1.30-alpine
+FROM docker.io/nginxinc/nginx-unprivileged:1.31-alpine
 # L'image de base est souvent en retard sur les correctifs de sécurité d'Alpine.
 USER root
 RUN apk upgrade --no-cache
