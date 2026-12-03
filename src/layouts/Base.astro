@@ -54,6 +54,10 @@ const ogImage = new URL('/og.png?v=3', Astro.site);
       <li><a href="/rss.xml">RSS</a></li>
       <li><a href="/mentions-legales">Mentions légales</a></li>
     </ul>
+    <a class="pledge" href="https://www.givingwhatwecan.org/pledge">
+      <img src="/logos/giving-what-we-can.svg" alt="" width="128" height="128" loading="lazy" />
+      <span>Je donne 10 % de mes revenus à des associations à fort impact.</span>
+    </a>
   </footer>
 </body>
 </html>
@@ -93,4 +97,8 @@ const ogImage = new URL('/og.png?v=3', Astro.site);
   .sig p { color: var(--mute); line-height: 1.4; }
   .sig b { color: var(--ink); }
   .foot ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+  .pledge { display: flex; gap: 12px; align-items: center; text-decoration: none; }
+  .pledge img { flex-shrink: 0; }
+  .pledge span { max-width: 20ch; line-height: 1.4; }
+  .pledge:hover span { text-decoration: underline; }
 </style>
