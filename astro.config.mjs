@@ -3,6 +3,8 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: 'https://cmnemoi.com',
   markdown: { shikiConfig: { theme: 'github-light' } },
+  // Pré-bundlé par Vite, le widget ne trouve plus son worker en développement.
+  vite: { optimizeDeps: { exclude: ['simulateur-statut'] } },
   // Anciennes URL du site Hugo
   redirects: {
     '/posts': '/blog',

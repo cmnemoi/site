@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Micro, EURL ou SASU" description="Micro, EURL, SASU, portage ou holding : compare ce que tu gardes vraiment en freelance, impôts de sortie payés, avec le moteur de calcul de l'URSSAF.">
+  <div class="wrap page">
+    <h1 class="display">Micro, EURL ou SASU : combien il te reste <em>à la fin</em></h1>
+    <p class="lede">Tu fixes ton TJM, tes jours, ton salaire et l'âge où tu t'arrêtes. Tu investis le reste dans un ETF World. Le classement montre ce que tu gardes, impôts de sortie payés.</p>
+    <simulateur-statut></simulateur-statut>
+    <noscript><p>Le simulateur a besoin de JavaScript pour calculer.</p></noscript>
+  </div>
+</Base>
+
+<script>
+  import 'simulateur-statut';
+</script>
+
+<style>
+  .page { padding-block: clamp(40px, 6vw, 88px); }
+  h1 { font-size: var(--fs-headline); margin-bottom: 24px; }
+  .lede { font-size: var(--fs-lede); color: var(--mute); line-height: 1.4; max-width: 62ch; margin-bottom: 16px; }
+</style>
