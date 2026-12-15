@@ -1,0 +1,21 @@
+package-lock.json
+  s_8d37a132c2be43::t_092e42ade2284b 12,3298-3300
+package.json
+  s_8d37a132c2be43::t_70ecbc973f28b2 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "670fef5bb6fcef58d3d5f53170538056bc76f423",
+  "prompts": {},
+  "sessions": {
+    "s_8d37a132c2be43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37731dc3-4dc0-4298-89c7-bd5da025ab8d",
+        "model": "unknown"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
