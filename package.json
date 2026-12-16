@@ -11,6 +11,6 @@
     "@astrojs/rss": "4.0.19",
     "@fontsource-variable/archivo": "5.3.0",
     "astro": "7.4.2",
-    "simulateur-statut": "0.2.2"
+    "simulateur-statut": "0.2.3"
   }
 }
