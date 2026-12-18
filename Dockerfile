@@ -1,4 +1,4 @@
-FROM docker.io/library/node:26-alpine AS build
+FROM docker.io/library/node:26.15.1-alpine AS build
 WORKDIR /site
 COPY package.json package-lock.json ./
 RUN npm ci
