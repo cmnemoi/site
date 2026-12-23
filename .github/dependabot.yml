@@ -1,4 +1,4 @@
-# Mises à jour hebdomadaires des images de base, regroupées en une seule PR.
+# Mises à jour hebdomadaires des images de base et des dépendances, regroupées en une PR par écosystème.
 version: 2
 updates:
   - package-ecosystem: docker
@@ -7,4 +7,11 @@ updates:
       interval: weekly
     groups:
       docker:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm:
         patterns: ["*"]
