@@ -10,7 +10,7 @@
   "dependencies": {
     "@astrojs/rss": "4.0.20",
     "@fontsource-variable/archivo": "5.3.1",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "simulateur-statut": "0.2.4"
   }
 }
